@@ -1,16 +1,16 @@
-## Hi there 👋
+# Булат Калабаев
+**Аналитик данных · опыт во взыскании · Алматы**
 
-<!--
-**kalabayevbr/kalabayevbr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+5 лет работаю с проблемной задолженностью и знаю процедуру от начала до конца.
+Перевожу этот опыт в аналитику: SQL, Python, DataLens.
 
-Here are some ideas to get you started:
+## Стек
+SQL (DuckDB, PostgreSQL) · Python (pandas) · Excel · Yandex DataLens
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Проекты
+- [Анализ сервиса «Яндекс Афиша»](ссылка) — SQL, Python, статистические тесты, дашборд
+- [Демо реестра должников](https://github.com/kalabayevbr/reestr_public) — интерфейс на синтетических данных
+- Пет-проект по банкротству физлиц — в работе
+
+## Образование
+Бакалавр делового администрирования · Яндекс Практикум, Data Analyst Pro
