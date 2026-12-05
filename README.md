@@ -8,7 +8,7 @@
 SQL (DuckDB, PostgreSQL) · Python (pandas) · Excel · Yandex DataLens
 
 ## Проекты
-- [Анализ сервиса «Яндекс Афиша»](ссылка) — SQL, Python, статистические тесты, дашборд
+- [Анализ сервиса «Яндекс Афиша»](https://github.com/kalabayevbr/yandex-afisha-analysis) — SQL, Python, статистические тесты, дашборд
 - [Демо реестра должников](https://github.com/kalabayevbr/reestr_public) — интерфейс на синтетических данных
 - Пет-проект по банкротству физлиц — в работе
 
